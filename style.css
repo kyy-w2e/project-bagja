@@ -1,0 +1,97 @@
+body{
+    font-family: Arial;
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+    background: white;
+}
+
+th, td{
+    border: 1px solid #ccc;
+    width: 14%;
+    height: 100px;
+    vertical-align: top;
+    padding: 5px;
+}
+
+th{
+    background: #333;
+    color: white;
+}
+
+.minggu{
+    background: red;
+    font-weight: bold;
+}
+
+.tanggal{
+    font-weight: bold;
+}
+
+td:last-child .tanggal{
+    color: red;
+    font-weight: bold;
+}
+
+.acara{
+    background: none;
+    color: red;
+    padding: 0;
+    border-radius: 0;
+    display: block;
+    width: auto;
+    height: auto;
+    text-align: left;
+    line-height: normal;
+}
+
+.event{
+    background: orange;
+    padding: 3px;
+    margin-top: 5px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+.acara a{
+    color: red;
+    font-weight: bold;
+}
+
+.btn{
+    display: inline-block;
+    padding: 10px;
+    background: green;
+    color: white;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+
+form{
+    background: white;
+    padding: 20px;
+    width: 300px;
+}
+
+input, textarea, select{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+button{
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
